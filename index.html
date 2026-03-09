@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>David Ibrahim | Cybersecurity Expert & Researcher</title>
+    <!-- Tailwind CSS CDN -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Inter -->
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700;800&display=swap" rel="stylesheet">
+    <style>
+        :root {
+            --bg-dark: #0a0a0a;
+            --accent-green: #10b981;
+            --card-bg: #111111;
+        }
+        body {
+            background-color: var(--bg-dark);
+            color: #ffffff;
+            font-family: 'Inter', sans-serif;
+            scroll-behavior: smooth;
+        }
+        .glow-text {
+            color: var(--accent-green);
+        }
+        .nav-link {
+            transition: color 0.3s ease;
+            color: #9ca3af;
+        }
+        .nav-link:hover {
+            color: var(--accent-green);
+        }
+        .section-title {
+            position: relative;
+            display: inline-block;
+            margin-bottom: 2.5rem;
+            font-size: 2rem;
+            font-weight: 700;
+        }
+        .section-title::after {
+            content: '';
+            position: absolute;
+            bottom: -10px;
+            left: 0;
+            width: 50px;
+            height: 4px;
+            background-color: var(--accent-green);
+        }
+        .card {
+            background-color: var(--card-bg);
+            border: 1px solid #1f2937;
+        }
+        .btn-primary {
+            background-color: var(--accent-green);
+            color: #000;
+            transition: all 0.3s ease;
+        }
+        .btn-primary:hover {
+            background-color: #059669;
+            transform: translateY(-2px);
+        }
+        .skill-tag {
+            background: rgba(16, 185, 129, 0.1);
+            border: 1px solid rgba(16, 185, 129, 0.2);
+            color: var(--accent-green);
+        }
+    </style>
+</head>
+<body class="selection:bg-emerald-500/30 selection:text-emerald-400">
+
+    <!-- Navigation -->
+    <nav class="fixed top-0 w-full z-50 bg-[#0a0a0a]/90 backdrop-blur-sm border-b border-white/5">
+        <div class="max-w-6xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-xl font-bold tracking-tight glow-text uppercase">David Ibrahim</div>
+            <div class="hidden md:flex gap-8 text-sm font-medium">
+                <a href="#about" class="nav-link">Profile</a>
+                <a href="#skills" class="nav-link">Expertise</a>
+                <a href="#experience" class="nav-link">Timeline</a>
+                <a href="#projects" class="nav-link">Works</a>
+                <a href="#contact" class="nav-link">Contact</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="pt-48 pb-32 px-6 max-w-6xl mx-auto text-center">
+        <h1 class="text-6xl md:text-8xl font-extrabold mb-6 glow-text tracking-tighter">David Ibrahim</h1>
+        <h2 class="text-2xl md:text-3xl font-bold mb-8 text-white">Offensive Security Researcher | Bug Hunter</h2>
+        <p class="max-w-3xl mx-auto text-gray-400 text-lg leading-relaxed mb-12">
+            Independent security researcher committed to securing the digital landscape. Specialized in deep-dive manual analysis, discovering critical authorization flaws, and identifying complex business logic vulnerabilities in enterprise-grade applications.
+        </p>
+        <div class="flex flex-wrap justify-center gap-4">
+            <a href="#projects" class="btn-primary px-8 py-3 rounded-md font-bold text-sm uppercase tracking-wider italic">Explore Projects</a>
+            <a href="https://github.com/david1brahim" target="_blank" class="border border-gray-700 hover:border-emerald-500 px-8 py-3 rounded-md font-bold text-sm uppercase tracking-wider transition-colors">GitHub Profile</a>
+            <a href="#contact" class="border border-gray-700 hover:border-emerald-500 px-8 py-3 rounded-md font-bold text-sm uppercase tracking-wider transition-colors">Get In Touch</a>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section id="about" class="py-24 px-6 max-w-6xl mx-auto border-t border-white/5">
+        <h2 class="section-title">Professional Background</h2>
+        <div class="card p-10 rounded-xl">
+            <div class="space-y-6 text-gray-300 leading-relaxed text-lg">
+                <p>
+                    David Ibrahim is an Egyptian-based cybersecurity academic and offensive security specialist. He is deeply invested in the art of manual exploitation and vulnerability assessment, bridging the gap between theoretical knowledge and real-world defense.
+                </p>
+                <p>
+                    His core technical focus lies in bypassing modern access controls, specifically targeting Insecure Direct Object References (IDOR) and broken object-level authorization. David actively contributes to global security by participating in managed disclosure programs, where he consistently delivers high-impact reports.
+                </p>
+                <p>
+                    Beyond hunting, he is an advocate for knowledge transparency, frequently publishing technical analysis and methodology breakdowns to help fellow researchers improve their testing workflows.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills & Expertise Section -->
+    <section id="skills" class="py-24 bg-[#0d0d0d] px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="section-title">Specialized Skills</h2>
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-12 mt-8">
+                <!-- Security Domains -->
+                <div class="card p-8 rounded-xl">
+                    <h3 class="text-white font-bold mb-6 text-xl border-b border-white/5 pb-4">Area of Focus</h3>
+                    <ul class="space-y-4">
+                        <li class="flex gap-3">
+                            <span class="text-emerald-500 font-bold">»</span>
+                            <p class="text-gray-400"><span class="text-white font-semibold">Web Application Auditing:</span> End-to-end security reviews with a focus on logic flows.</p>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-emerald-500 font-bold">»</span>
+                            <p class="text-gray-400"><span class="text-white font-semibold">Infrastructure Testing:</span> Mapping attack surfaces and identifying misconfigured services.</p>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-emerald-500 font-bold">»</span>
+                            <p class="text-gray-400"><span class="text-white font-semibold">Vulnerability Research:</span> Analyzing software behavior to find undocumented security flaws.</p>
+                        </li>
+                        <li class="flex gap-3">
+                            <span class="text-emerald-500 font-bold">»</span>
+                            <p class="text-gray-400"><span class="text-white font-semibold">Report Engineering:</span> Crafting comprehensive proof-of-concepts and mitigation strategies.</p>
+                        </li>
+                    </ul>
+                </div>
+
+                <!-- Mastered Vulnerabilities & Tools -->
+                <div class="space-y-8">
+                    <div class="card p-8 rounded-xl">
+                        <h3 class="text-white font-bold mb-6 text-xl">Vulnerability Taxonomy</h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="skill-tag px-3 py-1 rounded text-sm font-medium">BOLA/IDOR</span>
+                            <span class="skill-tag px-3 py-1 rounded text-sm font-medium">Injections (SQL/NoSQL)</span>
+                            <span class="skill-tag px-3 py-1 rounded text-sm font-medium">XSS & Client-side Bugs</span>
+                            <span class="skill-tag px-3 py-1 rounded text-sm font-medium">SSRF & RCE</span>
+                            <span class="skill-tag px-3 py-1 rounded text-sm font-medium">Logic Manipulation</span>
+                        </div>
+                    </div>
+                    <div class="card p-8 rounded-xl">
+                        <h3 class="text-white font-bold mb-6 text-xl">Primary Toolset</h3>
+                        <div class="flex flex-wrap gap-3">
+                            <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Burp Suite Professional</span>
+                            <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Nmap Scripting Engine</span>
+                            <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Nuclei & Custom Templates</span>
+                            <span class="bg-gray-800 text-gray-300 px-3 py-1 rounded text-sm">Ffuf/Gobuster</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Experience & Education -->
+    <section id="experience" class="py-24 px-6 max-w-6xl mx-auto">
+        <h2 class="section-title">Career & Education</h2>
+        <div class="grid grid-cols-1 lg:grid-cols-2 gap-12">
+            <!-- Experience -->
+            <div class="space-y-8">
+                <div class="border-l-2 border-emerald-500 pl-8 relative">
+                    <div class="absolute w-4 h-4 bg-emerald-500 rounded-full -left-[9px] top-0 shadow-[0_0_10px_#10b981]"></div>
+                    <h3 class="text-xl font-bold italic">Vulnerability Researcher — HackerOne</h3>
+                    <span class="text-emerald-500 text-sm font-bold block mb-4">2026 – Present</span>
+                    <ul class="text-gray-400 space-y-3 text-sm leading-relaxed">
+                        <li>• Investigating high-profile web assets for critical security regressions.</li>
+                        <li>• Specializing in identifying privilege escalation paths in multi-tenant environments.</li>
+                        <li>• Collaborating with engineering teams to validate and remediate reported findings.</li>
+                    </ul>
+                </div>
+            </div>
+
+            <!-- Education & Certs -->
+            <div class="space-y-8">
+                <div class="card p-6 rounded-xl border-emerald-500/20 shadow-xl">
+                    <h3 class="text-lg font-bold mb-1">Faculty of Computer and Information Technology</h3>
+                    <p class="text-emerald-500 text-sm mb-3 font-bold">Tanta University — Class of 2027</p>
+                    <p class="text-gray-400 text-sm">Specialized academic track focused on modern cryptography, offensive security, and network protocol analysis.</p>
+                </div>
+                <div>
+                    <h3 class="text-white font-bold mb-4 uppercase text-sm tracking-widest">Industry Credentials</h3>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="text-xs border border-emerald-500 px-4 py-2 rounded text-emerald-500 font-bold bg-emerald-500/10 shadow-[0_0_10px_rgba(16,185,129,0.2)]">eJPTv2 Certified</span>
+                        <span class="text-xs border border-gray-700 px-3 py-1 rounded text-gray-400">OSCP (Targeting)</span>
+                        <span class="text-xs border border-gray-700 px-3 py-1 rounded text-gray-400">eWPT / eWPTX</span>
+                        <span class="text-xs border border-gray-700 px-3 py-1 rounded text-gray-400">OSWA</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="py-24 bg-[#0d0d0d] px-6">
+        <div class="max-w-6xl mx-auto">
+            <h2 class="section-title">Open Source & Research</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-6">
+                <div class="card p-8 rounded-lg hover:border-emerald-500/50 transition-all group">
+                    <h3 class="text-white font-bold mb-3 group-hover:text-emerald-400">AutoRecon Engine</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed italic">A scalable reconnaissance framework integrating Amass and Subfinder for automated asset mapping.</p>
+                </div>
+                <div class="card p-8 rounded-lg border-emerald-500/40 bg-emerald-500/5 transition-all group">
+                    <h3 class="text-white font-bold mb-3 group-hover:text-emerald-400">IDOR Analysis Framework</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed italic">Comprehensive documentation on auditing Broken Object Level Authorization across RESTful APIs.</p>
+                </div>
+                <div class="card p-8 rounded-lg hover:border-emerald-500/50 transition-all group">
+                    <h3 class="text-white font-bold mb-3 group-hover:text-emerald-400">Infosec Knowledge Base</h3>
+                    <p class="text-gray-400 text-xs leading-relaxed italic">A curated repository of manual testing checklists and exotic vulnerability payload patterns.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="py-24 px-6 max-w-6xl mx-auto text-center">
+        <h2 class="section-title">Work With David</h2>
+        <p class="text-gray-400 mb-12 max-w-2xl mx-auto text-lg italic">
+            Currently accepting private program invitations and vulnerability assessment consulting.
+        </p>
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-8 mb-16">
+            <div class="p-6 card rounded-2xl">
+                <p class="text-emerald-500 text-2xl mb-2">✉</p>
+                <p class="text-gray-300 font-medium">di063010@gmil.com</p>
+            </div>
+            <div class="p-6 card rounded-2xl">
+                <p class="text-emerald-500 text-2xl mb-2">☎</p>
+                <p class="text-gray-300 font-medium">+20 1207231958</p>
+            </div>
+            <div class="p-6 card rounded-2xl">
+                <p class="text-emerald-500 text-2xl mb-2">📍</p>
+                <p class="text-gray-300 font-medium">Tanta, Egypt</p>
+            </div>
+        </div>
+        <div class="flex justify-center gap-10 text-emerald-500 font-bold tracking-[0.3em] text-xs">
+            <a href="https://github.com/david1brahim" target="_blank" class="hover:text-white hover:underline transition-all">GITHUB</a>
+            <a href="https://www.linkedin.com/in/david-ibrahim-01a9162b5" target="_blank" class="hover:text-white hover:underline transition-all">LINKEDIN</a>
+            <a href="https://hackerone.com/david1brahim" target="_blank" class="hover:text-white hover:underline transition-all">HACKERONE</a>
+        </div>
+    </section>
+
+    <footer class="py-12 border-t border-white/5 text-center text-gray-600 text-[10px] tracking-[0.5em] uppercase">
+        <p>© 2026 David Ibrahim • Security Practitioner</p>
+    </footer>
+
+</body>
+</html>
